@@ -293,6 +293,12 @@ rpi: require_prior_idle {
             bindings = <&mo 3>;
             require-prior-idle-ms = <125>;
           };
+        // Unlock ZMK Studio: press both bottom outer corner keys together
+        studio_unlocker {
+            timeout-ms = <100>;
+            key-positions = <24 35>;
+            bindings = <&studio_unlock>;
+        };
     };
 
     macros {
