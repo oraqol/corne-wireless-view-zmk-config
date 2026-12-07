@@ -150,7 +150,7 @@ rpi: require_prior_idle {
         btclall {
             timeout-ms = <100>;
             key-positions = <0 1 2 3 18>;
-            bindings = <&bt BT_CLR>;
+            bindings = <&bt BT_CLR_ALL>;
             require-prior-idle-ms = <125>;
         };
 
